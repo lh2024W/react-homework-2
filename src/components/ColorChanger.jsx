@@ -12,7 +12,7 @@ class ColorChanger extends Component {
 
   // метод изменения цвета
   changeColor = (color) => {
-    this.setState({ //изменяет состояние → React перерисовывает компонент
+    this.setState({  //изменяет состояние → React перерисовывает компонент
       backgroundColor: color
     });
   };
